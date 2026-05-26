@@ -16,6 +16,6 @@ func ConectaComBancoDeDados() {
 	stringDeConexao := "host=localhost user=root password=root dbname=root port=5433 sslmode=disable"
 	DB, err = gorm.Open(postgres.Open(stringDeConexao))
 	if err != nil {
-		log.Fatalf("Erro ao conectar com o banco de dados: %v", err)
+		log.Fatalf("Error to connect to database: %v", err)
 	}
 }
